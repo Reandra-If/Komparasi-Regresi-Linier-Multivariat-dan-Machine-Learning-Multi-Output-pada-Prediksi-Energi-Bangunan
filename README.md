@@ -1,0 +1,2 @@
+# Komparasi-Regresi-Linier-Multivariat-dan-Machine-Learning-Multi-Output-pada-Prediksi-Energi-Bangunan
+Komparasi Regresi Linier Multivariat dan Random Forest Multi-Output untuk memprediksi beban pemanas (Heating Load) dan pendingin (Cooling Load) bangunan secara bersamaan. Menggunakan 768 data desain fisik bangunan (UCI Dataset) dengan evaluasi R², RMSE, dan MAE guna mendukung desain hemat energi.
